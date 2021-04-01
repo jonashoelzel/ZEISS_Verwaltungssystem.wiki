@@ -9,5 +9,5 @@
 **Definition of Ready**
 - User-Story ist definiert und dokumentiert
 - Akzeptanzkriterien sind definiert
-- Das DEvTeam hat eine gute Vorstellung davon, wie die Demonstration dieser User-Story aussehen könnte.
+- Das DevTeam hat eine gute Vorstellung davon, wie die Demonstration dieser User-Story aussehen könnte.
 - Abhängigkeiten der User Story sind identifiziert.
