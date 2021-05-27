@@ -1,6 +1,8 @@
 **Prio 1:**
 I.	Löschen von Veröffentlichungen
+
 II.	Ändern von Veröffentlichungen
+
 III.	Einlesen und speichern der Excelliste
 
 **Prio 2:**
